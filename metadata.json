@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: CoachHub Solutions",
+  "description": "Plataforma SaaS de gestión deportiva para baloncesto: control de asistencia, roster de alumnos Notion, pizarra táctica, almacén de drills, planificación de prácticas, scouting y entrenamientos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
